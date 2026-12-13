@@ -29,7 +29,7 @@ A RESTful API for managing subscription services and tracking renewal dates.
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/subscription-tracker-api.git
+git clone https://github.com/prabhatisme/subscription-tracker-api.git
 cd subscription-tracker-api
 ```
 
